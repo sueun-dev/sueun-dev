@@ -16,11 +16,11 @@ Bitcoin transaction selection and mempool linearization, block-template optimiza
 > Auto-updated from merged pull requests to external repositories, sorted by upstream stars.
 
 <!-- OSS-CONTRIBUTIONS:START -->
-<p><strong>🌟 856.1k+ stars reached &nbsp;·&nbsp; 58 open-source projects &nbsp;·&nbsp; 77 merged PRs</strong></p>
+<p><strong>🌟 856.7k+ stars reached &nbsp;·&nbsp; 58 open-source projects &nbsp;·&nbsp; 77 merged PRs</strong></p>
 
 | Project | Stars | Contribution |
 | --- | --- | --- |
-| [morluto/rea](https://github.com/morluto/rea) | ⭐ 510.8k | [#9095](https://github.com/morluto/rea/pull/9095) fix(javascript): name minified receiverless import calls by their final callee |
+| [morluto/rea](https://github.com/morluto/rea) | ⭐ 511.3k | [#9095](https://github.com/morluto/rea/pull/9095) fix(javascript): name minified receiverless import calls by their final callee |
 | [prometheus/prometheus](https://github.com/prometheus/prometheus) | ⭐ 68.4k | [#19367](https://github.com/prometheus/prometheus/pull/19367) fix(model/histogram): do not miss counter resets behind empty buckets in DetectReset |
 | [aquasecurity/trivy](https://github.com/aquasecurity/trivy) | ⭐ 41.4k | [#11071](https://github.com/aquasecurity/trivy/pull/11071) fix(nodejs): derive Bun package name and version from the identifier · +2 more |
 | [gofiber/fiber](https://github.com/gofiber/fiber) | ⭐ 41.2k | [#4507](https://github.com/gofiber/fiber/pull/4507) 🐛 bug: Fix the normalization of the leading slash in the root path for fs.FS static serving |
@@ -43,7 +43,7 @@ Bitcoin transaction selection and mempool linearization, block-template optimiza
 <summary><strong>Open PRs under review</strong> in external projects — <em>click to expand · auto-updated</em></summary>
 
 <!-- OSS-IN-REVIEW:START -->
-<p><strong>🔍 31 open PRs in review &nbsp;·&nbsp; 29 projects &nbsp;·&nbsp; ⭐ 228.2k+ combined</strong></p>
+<p><strong>🔍 31 open PRs in review &nbsp;·&nbsp; 29 projects &nbsp;·&nbsp; ⭐ 228.3k+ combined</strong></p>
 
 | Project | Stars | Contribution |
 | --- | --- | --- |
