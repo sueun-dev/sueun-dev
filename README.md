@@ -16,11 +16,11 @@ Bitcoin transaction selection and mempool linearization, block-template optimiza
 > Auto-updated from merged pull requests to external repositories, sorted by upstream stars.
 
 <!-- OSS-CONTRIBUTIONS:START -->
-<p><strong>🌟 857.8k+ stars reached &nbsp;·&nbsp; 58 open-source projects &nbsp;·&nbsp; 77 merged PRs</strong></p>
+<p><strong>🌟 858.2k+ stars reached &nbsp;·&nbsp; 58 open-source projects &nbsp;·&nbsp; 77 merged PRs</strong></p>
 
 | Project | Stars | Contribution |
 | --- | --- | --- |
-| [morluto/rea](https://github.com/morluto/rea) | ⭐ 512.3k | [#9095](https://github.com/morluto/rea/pull/9095) fix(javascript): name minified receiverless import calls by their final callee |
+| [morluto/rea](https://github.com/morluto/rea) | ⭐ 512.7k | [#9095](https://github.com/morluto/rea/pull/9095) fix(javascript): name minified receiverless import calls by their final callee |
 | [prometheus/prometheus](https://github.com/prometheus/prometheus) | ⭐ 68.5k | [#19367](https://github.com/prometheus/prometheus/pull/19367) fix(model/histogram): do not miss counter resets behind empty buckets in DetectReset |
 | [aquasecurity/trivy](https://github.com/aquasecurity/trivy) | ⭐ 41.4k | [#11071](https://github.com/aquasecurity/trivy/pull/11071) fix(nodejs): derive Bun package name and version from the identifier · +2 more |
 | [gofiber/fiber](https://github.com/gofiber/fiber) | ⭐ 41.2k | [#4507](https://github.com/gofiber/fiber/pull/4507) 🐛 bug: Fix the normalization of the leading slash in the root path for fs.FS static serving |
@@ -29,7 +29,7 @@ Bitcoin transaction selection and mempool linearization, block-template optimiza
 | [jackc/pgx](https://github.com/jackc/pgx) | ⭐ 14.6k | [#2651](https://github.com/jackc/pgx/pull/2651) pgtype: preserve delimiters inside multirange bounds · +3 more |
 | [coredns/coredns](https://github.com/coredns/coredns) | ⭐ 14.5k | [#8421](https://github.com/coredns/coredns/pull/8421) plugin/rewrite: apply rcode rewrites to responses with no records · +1 more |
 | [cert-manager/cert-manager](https://github.com/cert-manager/cert-manager) | ⭐ 14.2k | [#9129](https://github.com/cert-manager/cert-manager/pull/9129) fix(webhook): validate renewBeforePercentage against the effective renewBefore · +1 more |
-| [open-policy-agent/opa](https://github.com/open-policy-agent/opa) | ⭐ 12.6k | [#9004](https://github.com/open-policy-agent/opa/pull/9004) semver: reject leading zeroes and empty pre-release/build · +2 more |
+| [open-policy-agent/opa](https://github.com/open-policy-agent/opa) | ⭐ 12.7k | [#9004](https://github.com/open-policy-agent/opa/pull/9004) semver: reject leading zeroes and empty pre-release/build · +2 more |
 | [anchore/syft](https://github.com/anchore/syft) | ⭐ 10.1k | [#5201](https://github.com/anchore/syft/pull/5201) fix(rpm): keep the epoch when parsing RPM manifest packages · +1 more |
 | [SeaQL/sea-orm](https://github.com/SeaQL/sea-orm) | ⭐ 10.1k | [#3093](https://github.com/SeaQL/sea-orm/pull/3093) Fix non-compiling codegen for Money columns with precision and scale |
 | [charmbracelet/bubbles](https://github.com/charmbracelet/bubbles) | ⭐ 9.1k | [#1008](https://github.com/charmbracelet/bubbles/pull/1008) fix(textarea): count runes, not display width, for CharLimit |
@@ -56,7 +56,7 @@ Bitcoin transaction selection and mempool linearization, block-template optimiza
 | [rq/rq](https://github.com/rq/rq) | ⭐ 10.7k | [#2498](https://github.com/rq/rq/pull/2498) Stop Group._add_jobs from executing the caller's pipeline |
 | [anchore/syft](https://github.com/anchore/syft) | ⭐ 10.1k | [#5216](https://github.com/anchore/syft/pull/5216) fix(elixir): use Hex package names from mix.lock · +2 more |
 | [golang-jwt/jwt](https://github.com/golang-jwt/jwt) | ⭐ 9.3k | [#526](https://github.com/golang-jwt/jwt/pull/526) fix: reject out-of-range numeric dates instead of silently wrapping |
-| [scikit-learn-contrib/imbalanced-learn](https://github.com/scikit-learn-contrib/imbalanced-learn) | ⭐ 7.1k | [#1219](https://github.com/scikit-learn-contrib/imbalanced-learn/pull/1219) [MRG] Fix InstanceHardnessThreshold class probability indexing |
+| [scikit-learn-contrib/imbalanced-learn](https://github.com/scikit-learn-contrib/imbalanced-learn) | ⭐ 7.2k | [#1219](https://github.com/scikit-learn-contrib/imbalanced-learn/pull/1219) [MRG] Fix InstanceHardnessThreshold class probability indexing |
 | [tslearn-team/tslearn](https://github.com/tslearn-team/tslearn) | ⭐ 3.2k | [#770](https://github.com/tslearn-team/tslearn/pull/770) [MRG] Avoid datetime64 rounding in feature synchronization |
 | [goccy/go-yaml](https://github.com/goccy/go-yaml) | ⭐ 2.3k | [#902](https://github.com/goccy/go-yaml/pull/902) fix(parser): limit nesting depth to avoid quadratic parse time |
 | [mjpost/sacrebleu](https://github.com/mjpost/sacrebleu) | ⭐ 1.3k | [#303](https://github.com/mjpost/sacrebleu/pull/303) Reject corpus length mismatches when using cached references |
